@@ -2,7 +2,7 @@
 
 **Research date:** 2026-12-30 · **Primary-source verification pass:** 2026-12-30
 **Prepared in:** Mistral Vibe research session for Kai — prospective research-focused startup
-**Team context:** MD/PhD, machine learning & computational biology; co-founder: pediatric oncologist, CRISPR / prime-editing wet lab, in vitro & in vivo (CAR-T etc.)
+**Team context:** MD/PhD, machine learning & computational biology; co-founder: pediatric oncologist, CRISPR / prime-editing wet lab, in vitro & in vivo (CAR-T etc.), **plus hands-on LNP design** (own research project) **and mouse surgery** (in vivo operations) — added 2026-12-30
 **Core question:** Are companies working on epigenetic reprogramming treatments — phasic (targeted) overexpression of transcription factors in target tissues via targeted LNP delivery — for recovery after **stroke** or **myocardial infarction (MI)**, similar to NewLimit's programs?
 
 **Verification legend:** ✅ verified against a primary source (registry, patent record, paper, company press release/blog) · 🔶 **corrected** — the original claim was wrong; the corrected value and source are given · ⚠️ unverified / secondary sources only · ❌ not confirmed (claim unsupported)
@@ -180,10 +180,12 @@ Non-viral, redosable, **phasic** TF / epigenetic-editor delivery to ischemic hea
 4. Safety in post-ischemic milieu (teratoma/copy-number data; c-Myc exclusion rationale per Nature Biotech 2026).
 5. Capital intensity — now sharpened by big-pharma retrenchment (Spark CHF 2.1B write-down, SPK-8011 and CRC-vaccine terminations).
 
-### 10.3 Team fit (unchanged)
+### 10.3 Team fit (updated 2026-12-30 — co-founder's LNP-design and mouse-surgery experience added)
 - **ML/comp bio + MD:** payload/cocktail discovery screens (NewLimit's "Ambrosia" multi-task in silico models are the benchmark), delivery optimization, PD biomarkers (single-cell multiome, epigenetic clocks); regeneration indications offer cleaner endpoints (scar size, LVEF, mRS/NIHSS).
 - **CRISPR/prime-editing wet lab:** maps onto verified epigenome-editing players (Tune — LNP-RNA dCas9 silencer with clinical cccDNA data; nChroma — cautionary tale of a halted trial; Navega — ZF-KRAB; Prime Medicine — prime editing in clinic) or onto building dCas9-TET1/DNMT3A editors as a durable, tunable alternative to TF overexpression.
-- **Gap to fill:** LNP formulation chemistry (cf. Zhang 2026's H4T3 lipid chemistry as a publishable example) and large-animal cardiology/neurology.
+- **LNP design (co-founder, own research project):** hands-on LNP formulation experience — closes the delivery-chemistry gap **at research scale** (cf. Zhang 2026's H4T3/H4T3_F6 ionizable-lipid LNP chemistry as the publishable benchmark). The remaining delivery gap is **clinical-scale/GMP CMC** (lipid synthesis at scale, formulation robustness, analytics), not basic LNP design.
+- **Mouse surgery (co-founder):** in vivo operations enable **in-house preclinical models** — LAD-ligation MI and MCAO stroke models with intramyocardial / intracerebral / systemic LNP-mRNA delivery — i.e. the team can itself run the decisive experiments of the verified literature (JMCC 2026 OSK post-MI mouse study; Sun 2024 EV-miR mouse MI; Macip 2024 systemic AAV-OSK in aged mice; Zhang 2026 CCl₄ liver fibrosis) **using its own LNP formulation**, instead of depending on CROs for small-animal work. This is the single biggest capability change for a research-focused startup: proprietary in vivo data generation from day one.
+- **Remaining gaps to fill:** clinical-scale/GMP LNP CMC, **large-animal (pig/NHP) cardiology & neurology**, GLP toxicology, and regulatory/clinical development.
 
 ### 10.4 Positioning
 Acute-injury regeneration (post-MI, post-stroke) with defined endpoints; differentiation = **non-viral, transient, redosable** vs AAV; note the FTO landscape (Section 9) may favor **novel TF cocktails / epigenome editors / delivery IP** over OSK composition-of-matter.
